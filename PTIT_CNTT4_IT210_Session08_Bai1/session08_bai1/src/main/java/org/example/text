@@ -1,0 +1,5 @@
+Lỗi nằm ở việc sử dụng annotation @NotNull.
+
+Cơ chế: @NotNull chỉ kiểm tra xem giá trị có phải là null hay không.
+
+Vấn đề: Nếu người dùng gửi một chuỗi chỉ toàn dấu cách (ví dụ: "   "), nó vẫn được coi là "không null". Do đó, dữ liệu rỗng này sẽ vượt qua kiểm tra và lưu thẳng vào Database.
